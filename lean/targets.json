@@ -24,6 +24,30 @@
           "value": "确定含一个二能级子系统与两个等维子系统的三部最大纠缠态在张量积基中的最少非零坐标数。猜想给出每个不小于二的公共维数所对应的确切值，即公共维数的两倍减二，并要求该值可达到且为最小值。"
         }
       },
+      "review": {
+        "boundary_cases": "The common dimension two gives three qubits and predicted minimum two. The dimension range extends beyond Table Twelve.",
+        "correspondence": {
+          "conclusion": "At each allowed common dimension, every class member has length at least twice that dimension minus two, and some member has precisely that length.",
+          "correspondence": "The finite index product gives exactly the source coordinate space. Linear maps implement the contractions and finite cardinality counts support. The conjunction of the lower bound and attainment gives the original minimum equality.",
+          "definitions": "Equation One gives the coordinates, Definition Two dot One gives simultaneous minimization, Equation Two gives the minimum support count, and Appendix A gives the four invariants.",
+          "hypotheses": "The common dimension is at least two in the ordered nontrivial tripartite setting. All coordinates are complex relative to a fixed product basis.",
+          "reviewer": "site-review-FqmqPLilpQfL1QS-1tPzkk-Rn37mV9mOp02o29g0uiM",
+          "scope": "The review covers the complete first clause. The unequal-dimension qubit clause and the clause with all three dimensions at least three are separately stated by the authors.",
+          "source_statement": "The first item of Conjecture Three dot Four on page eighteen assigns a minimum length to a class with one qubit and two equal factors."
+        },
+        "dependencies": "Mathlib provides finite index types, complex linear maps, kernel dimensions and finite cardinality. All invariants and class membership are defined inside the proposition.",
+        "domains": "The common dimension is a natural number at least two. The states are arbitrary complex coordinate arrays. Invariant dimensions and coordinate counts are natural numbers.",
+        "evidence": {
+          "audit_sha256": "11cb232bab495b4522029ccf6a2fbc7206056797c263bd83523d055d3acffb39",
+          "owner_pull_request": 1,
+          "proposal_sha256": "7a7512505e37aec5a5d1f5c7a2481c9f2f32a910153167f2943610fb8b6c1f15"
+        },
+        "nonvacuity": "The source recognizes possible empty classes. The existential conjunct explicitly requires each admitted class to contain a member at the specified length.",
+        "preparer": "site-publication-559c410459a32988f18f1ec75460e7976e36f309",
+        "reviewer": "site-review-FqmqPLilpQfL1QS-1tPzkk-Rn37mV9mOp02o29g0uiM",
+        "source_sha256": "7484b3728f2fbf1c0be4f26dc242c14a3db631e74476d12fc5f6c79acae1e787",
+        "target_digest": "91f1064146c5a92ebf683bfb8fc7e5bd02f9381d70bc70836924ed9df02e239c"
+      },
       "source": {
         "authors": [
           "Roman V. Buniy",
@@ -36,7 +60,7 @@
         "revision": "559c410459a32988f18f1ec75460e7976e36f309",
         "sha256": "7484b3728f2fbf1c0be4f26dc242c14a3db631e74476d12fc5f6c79acae1e787"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "91f1064146c5a92ebf683bfb8fc7e5bd02f9381d70bc70836924ed9df02e239c"
     }
   }

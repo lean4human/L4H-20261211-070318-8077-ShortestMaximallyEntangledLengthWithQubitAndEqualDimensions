@@ -1,0 +1,97 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The lower endpoint is the three-qubit system. The domain has no upper bound from Table Twelve.",
+      "clause": "dimension-and-coordinate-domain",
+      "conclusion": "The conjecture specifies an exact minimum for each of these dimension triples.",
+      "definitions": "A state is any complex array indexed by a product of sets of sizes two, the common dimension and the common dimension.",
+      "dependencies": "Equation One defines product-basis coordinates and the tripartite discussion on page thirteen orders the factor dimensions.",
+      "hypotheses": "The qubit fixes the first size and the other two sizes agree in the nontrivial ordered tripartite regime.",
+      "nonvacuity": "Dimension two is in the range, and the witness clause requires a member of the relevant class for every dimension in that range.",
+      "quantifiers": "The exterior binder ranges over every natural common dimension at least two and governs the entire conjunction.",
+      "scope_and_credit": "This is the first branch directly proposed by Buniy, Feger and Kephart in the first arXiv version.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The first input always has dimension two, and the other two have the common dimension even at the lower endpoint.",
+      "clause": "three-single-factor-kernels",
+      "conclusion": "The first map leaves the second and third indices free, the second leaves the first and third free, and the third leaves the first and second free.",
+      "definitions": "Each contraction is complex linear in its single-factor input. Target lines forty-five through fifty measure the three kernel dimensions.",
+      "dependencies": "Appendix A illustrates the contractions on a symmetric state. The third left-side input index follows the summation index, as verified by the free indices and the right side.",
+      "hypotheses": "Coordinates are arbitrary complex numbers in a fixed product basis. Each input space matches the corresponding contracted factor.",
+      "nonvacuity": "The maps and their kernels are defined for every state, and each kernel contains its zero vector.",
+      "quantifiers": "For each state and each map the output ranges over all index pairs complementary to the index being summed.",
+      "scope_and_credit": "These are the source authors’ algebraic invariants. The first length clause supplies no additional hypothesis about their numerical values.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At the lower endpoint each block has four output coordinates. At any larger size the second and third block dimensions are the square of the common dimension.",
+      "clause": "joint-kernel",
+      "conclusion": "The three blocks leave duplicate indices of factors one, two and three free in turn. Their product map requires all three blocks to vanish on the same array.",
+      "definitions": "The joint kernel consists of the arrays satisfying all three families. Its complex dimension is the fourth invariant at target lines fifty-one and fifty-two.",
+      "dependencies": "The three equation families and the definition just after them in Appendix A give the joint kernel and its dimension.",
+      "hypotheses": "The auxiliary array lies in the same coordinate space. Each equation uses bilinear products and sums over both complementary factor indices.",
+      "nonvacuity": "The homogeneous equations admit the zero array for every state. Their common solutions form a well-defined complex subspace.",
+      "quantifiers": "For a fixed state, every pair of free indices is tested independently in each of the three equation families.",
+      "scope_and_credit": "The fourth invariant follows the definition of the original authors. The statement uses no conjectured value for this invariant.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At dimension two the comparison is still against the full three-qubit coordinate space. The definition continues unchanged at all greater sizes.",
+      "clause": "simultaneous-minimization",
+      "conclusion": "Each invariant for the candidate is at most its corresponding value on any comparison array, as required for minimization.",
+      "definitions": "The maximally entangled class is the set of states attaining all four individual invariant minima simultaneously.",
+      "dependencies": "Definition Two dot One gives simultaneous minimization, and Appendix A identifies the four invariants used in the tripartite case.",
+      "hypotheses": "The comparison uses the full complex coordinate space of the fixed dimensions. Class membership and normalization impose no restriction on the comparison arrays.",
+      "nonvacuity": "The definition allows an empty class if the minima fail to occur together. The final witness obligation establishes nonemptiness at each admitted size.",
+      "quantifiers": "For each candidate state the comparison ranges over every array with the same dimensions and tests all four inequalities against it.",
+      "scope_and_credit": "The class definition belongs to the source authors. Their separate conjecture on the principal invariant is outside the target scope.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The zero array has zero support. The conjectured class minimum at common dimension two is two.",
+      "clause": "coordinate-length",
+      "conclusion": "Finite cardinality realizes the proposed length function. The two final conjuncts characterize the corresponding minimum.",
+      "definitions": "The finite support is the set of all index triples whose state coefficient is nonzero.",
+      "dependencies": "Equation Two of the source defines the minimum length and the subsequent paragraph specializes it to the maximally entangled class.",
+      "hypotheses": "Coordinates are complex scalars in a fixed tensor-product basis. Each qualifying index contributes once to length.",
+      "nonvacuity": "The support is finite for every state, and the witness in the conclusion ensures the claimed minimum has an attaining member.",
+      "quantifiers": "The length counts coordinates of each state and the minimum compares only lengths of members of its class.",
+      "scope_and_credit": "The original authors ask for the minimum of the nonzero product-basis coordinate count within the class.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The bound is two at the lower endpoint. Natural subtraction agrees with ordinary subtraction on the full admitted range.",
+      "clause": "universal-lower-bound",
+      "conclusion": "The bound is twice the common dimension minus two and sits on the smaller side of the inequality.",
+      "definitions": "Class membership requires simultaneous minimization of all four invariants, and length is the coordinate support size.",
+      "dependencies": "This is the universal consequence of the numerical minimum defined on page nine. There is no restriction from the finite table.",
+      "hypotheses": "The first factor has dimension two. The other two share an arbitrary dimension of at least two, and the inequality tests class members.",
+      "nonvacuity": "The lower bound could hold vacuously for an empty class. The other conjunct supplies a member at the specified length.",
+      "quantifiers": "Every class member at every dimension covered by the exterior binder satisfies the inequality.",
+      "scope_and_credit": "This belongs to the first source equality. The registered third-clause refutation has three factors of dimensions at least three.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The witness requirement applies already to three qubits and continues beyond the dimension samples in the table.",
+      "clause": "attainment",
+      "conclusion": "Some member has length exactly twice the common dimension minus two. The lower-bound conjunct then identifies this as the minimum.",
+      "definitions": "The witness minimizes all four kernel dimensions simultaneously and has the prescribed finite support count.",
+      "dependencies": "The witness implements attainment in the page nine minimum. The symmetric-state result in Appendix A addresses membership and invariant values.",
+      "hypotheses": "The first factor is a qubit and the common size of the other factors is at least two. Membership is asserted of the witness.",
+      "nonvacuity": "A member of the specified length guarantees the class is nonempty in each admitted dimension.",
+      "quantifiers": "Each allowed common dimension has its own existentially quantified witness in the corresponding state space.",
+      "scope_and_credit": "The witness is part of the original authors’ first equality. The fixed third-clause refutation supplies no witness for this clause.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "7a7512505e37aec5a5d1f5c7a2481c9f2f32a910153167f2943610fb8b6c1f15",
+  "repository": "lean4human/L4H-20261211-070318-8077-ShortestMaximallyEntangledLengthWithQubitAndEqualDimensions",
+  "reviewer_operation": "site-review-FqmqPLilpQfL1QS-1tPzkk-Rn37mV9mOp02o29g0uiM",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The first equality on page eighteen states a separate conjectural minimum. The audit covers the common dimension, complex coordinate space, four invariants, class membership and support count, followed by both the universal lower bound and attainment at every dimension. Table Twelve is a set of examples. The two adjacent equalities have distinct dimension domains.",
+  "source_digest": "7484b3728f2fbf1c0be4f26dc242c14a3db631e74476d12fc5f6c79acae1e787",
+  "target_id": "proposition"
+}
