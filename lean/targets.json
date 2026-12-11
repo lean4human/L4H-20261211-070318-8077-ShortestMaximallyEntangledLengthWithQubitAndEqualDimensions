@@ -9,5 +9,35 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-070318-8077-ShortestMaximallyEntangledLengthWithQubitAndEqualDimensions",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Buniy, Feger and Kephart conjectured that for every integer $d\\ge 2$, the shortest coordinate length in the maximally entangled class of a tripartite system of dimensions $D=(2,d,d)$ is\n$$L_{(2,d,d)}=2d-2.$$\nHere $C_D$ is the maximally entangled class defined by simultaneous minimization of the four algebraic entanglement invariants, and $L(v)$ counts nonzero coordinates in the tensor-product basis. Thus the claim is precisely\n$$\\begin{gathered}\n\\exists v\\in C_{(2,d,d)}:\\ L(v)=2d-2,\\\\\n\\forall w\\in C_{(2,d,d)}:\\ L(w)\\ge 2d-2.\n\\end{gathered}$$",
+          "title": "Shortest length of a maximally entangled class with a qubit and two equal local dimensions",
+          "value": "Determine the minimum possible number of nonzero product-basis coordinates of a maximally entangled state in a tripartite system with one qubit and two equal local dimensions. The conjecture specifies twice the common dimension minus two, including attainment and minimality, for every common dimension of at least two."
+        },
+        "zh": {
+          "statement": "Buniy、Feger 和 Kephart 猜想，对每个整数 $d\\ge 2$，局部维数为 $D=(2,d,d)$ 的三部系统的最大纠缠类具有最短坐标长度\n$$L_{(2,d,d)}=2d-2.$$\n其中 $C_D$ 是通过同时最小化四个代数纠缠不变量定义的最大纠缠类，$L(v)$ 是张量积基中非零坐标的个数。因此猜想的完整断言为\n$$\\begin{gathered}\n\\exists v\\in C_{(2,d,d)}:\\ L(v)=2d-2,\\\\\n\\forall w\\in C_{(2,d,d)}:\\ L(w)\\ge 2d-2.\n\\end{gathered}$$",
+          "title": "一个二能级因子与两个等维因子的最大纠缠类最短长度",
+          "value": "确定含一个二能级子系统与两个等维子系统的三部最大纠缠态在张量积基中的最少非零坐标数。猜想给出每个不小于二的公共维数所对应的确切值，即公共维数的两倍减二，并要求该值可达到且为最小值。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Roman V. Buniy",
+          "Robert P. Feger",
+          "Thomas W. Kephart"
+        ],
+        "locator": "Page 18, Section Three, subsection C, Conjecture Three dot Four, first clause.",
+        "path": "README.md",
+        "prior_credit": "The three authors proposed this equal-dimension qubit clause in the first version of their preprint in 2022, following their computations in Table Twelve. The present target records their complete first equality.",
+        "revision": "559c410459a32988f18f1ec75460e7976e36f309",
+        "sha256": "7484b3728f2fbf1c0be4f26dc242c14a3db631e74476d12fc5f6c79acae1e787"
+      },
+      "state": "preparing",
+      "target_digest": "91f1064146c5a92ebf683bfb8fc7e5bd02f9381d70bc70836924ed9df02e239c"
+    }
+  }
 }
